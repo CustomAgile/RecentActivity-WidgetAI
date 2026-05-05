@@ -1,0 +1,8 @@
+{
+  "name": "Recent Activity",
+  "description": "Recent Activity — a CustomAgile Rally widget",
+  "sdk": "html",
+  "version": "0.1.0",
+  "bundleReact": false,
+  "build": 0
+}
